@@ -1,0 +1,10 @@
+
+
+---
+
+## 📦 requirements.txt
+
+```text
+numpy>=1.24.0
+matplotlib>=3.7.0
+
